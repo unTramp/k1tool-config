@@ -2,7 +2,7 @@
   "schema": 1,
   "ios": {
     "min_build": 200,
-    "latest_build": 202,
+    "latest_build": 203,
     "store_url": "https://apps.apple.com/app/id6448659231"
   },
   "android": {
